@@ -41,3 +41,17 @@ Provides insights into customer behaviour and customer-related business performa
 
 ## What I Learned
 Through this project, I practised data cleaning, data modelling, DAX measures and creating interactive dashboards in Power BI.
+
+## Dashboard Screenshots
+
+### 1. Executive Overview
+![Executive Overview](executive-overview.png)
+
+### 2. Sales Performance
+![Sales Performance](sales-performance.png)
+
+### 3. Product Performance & Profitability
+![Product Performance](product-performance.png)
+
+### 4. Customer Intelligence
+![Customer Intelligence](customer-intelligence.png)
